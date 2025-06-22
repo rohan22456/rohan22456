@@ -21,7 +21,7 @@
 
 - 💬 Ask me about **javascript**
 
-- 📫 How to reach me **@gmail.com**
+- 📫 How to reach me **raj4urohan@gmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
