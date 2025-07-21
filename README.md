@@ -13,7 +13,7 @@
 -->
 
 <p style="font-size: 2rem">Profile Views</p>
-<img src="https://profile-counter.glitch.me/{rohan22456}/count.svg" alt="Visitor Count" width="200">
+<img src="https://profile-counter.glitch.me/rohan22456/count.svg" alt="Visitor Count" width="200">
 
 
  
