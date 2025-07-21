@@ -6,7 +6,7 @@
 
 <!--
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rajvipulraj401&label=Profile+views&color=0e75b6&style=flat" alt="rajvipulraj401" />
+  <img src="https://komarev.com/ghpvc/?username=rohan22456&label=Profile%20views&color=0e75b6&style=flat" alt="Visitor Count" width="200"/>
 </p>
 ![Visitor Count](https://profile-counter.glitch.me/{rohan22456}/count.svg )
 
