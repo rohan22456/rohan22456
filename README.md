@@ -1,70 +1,82 @@
-<img  src="https://readme-typing-svg.herokuapp.com?color=7C3BED&lines=Hi..!+I+am+Rohan+👋+" width="100%">
-<h2 align="center" style =" margin-top:-150px">A 💻 Passionate Front-End Developer skilled in HTML, CSS, and JavaScript  </h2>
+<h1 align="center">Hi, I’m Rohan Raj</h1>
 
+<p align="center"><strong>Software Developer | Frontend &amp; Full Stack Development</strong></p>
 
-<img align="right" alt="coding" width="400" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.dribbble.com%2Fusers%2F2131993%2Fscreenshots%2F4948736%2Fthoughtworks-gif_dribbble.gif&f=1&nofb=1&ipt=7079c5ba1be544d9b7d890d2559c7a84de1285dfae209368f824fc8aeee6fc05&ipo=images" style="margin-right: 100px;" />
-
-<!--
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rohan22456&label=Profile%20views&color=0e75b6&style=flat" alt="Visitor Count" width="200"/>
-</p>
-![Visitor Count](https://profile-counter.glitch.me/{rohan22456}/count.svg )
-
--->
-
-<p style="font-size: 2rem">Profile Views</p>
-<img src="https://profile-counter.glitch.me/rohan22456/count.svg" alt="Visitor Count" width="200">
-
-
- 
-- 🌱 I’m currently learning **javascript and css**
-
-- 💬 Ask me about **javascript**
-
-- 📫 How to reach me **raj4urohan@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/rohan-raj-468065289/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="rohan-raj-468065289" height="25" width="68" /></a>&nbsp;
- <a href="https://twitter.com/DarkBalerion69" target="blank"><img align="center" src="https://img.shields.io/badge/Twitter-%230077B5.svg?logo=Twitter&logoColor=white" alt="rohan-raj-468065289" height="25" width="55" /></a>&nbsp;
-</p>
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vipul-raj-00a0101b6/) -->
-
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left">
- 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" width="50" height="25"/>
-  </a>&nbsp;&nbsp;
-
- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" width="50" height="25" style="border-radius:5px" />
-  </a>&nbsp;&nbsp;
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" width="70" height="25"/>
-  </a>&nbsp;&nbsp;
-
- <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" width="50" height="25"/>
-  </a>&nbsp;&nbsp;
-
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" width="50" height="25"/>
-  </a>&nbsp;&nbsp;
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" width="50" height="25"/>
-  </a>
-</p>
- 
-<p>
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rohan22456&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats">
-  &nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohan22456&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="GitHub Top Languages">
+<p align="center">
+  <a href="https://rohan-pink.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=flat&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/rohan-raj-468065289/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat"></a>
 </p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohan22456&theme=dark&hide_border=false"width="75%" alt="rohan22456" /></p>
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=rohan22456&amp;label=Profile%20views&amp;color=475569&amp;style=flat">
+</p>
+
+## About Me
+
+I enjoy building responsive interfaces and the APIs behind them, from event registration forms to dashboards that help teams spot service issues.
+
+- **Experience** — Web Developer at CGXI India Private Limited and Web Developer Intern at Sure Proed.
+- **Education** — B.Tech in Computer Science Engineering (AI specialization), Techno India University.
+
+## Technical Skills
+
+**Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-101820?style=flat&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-101820?style=flat&logo=tailwindcss&logoColor=06B6D4)
+
+**Backend & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-101820?style=flat&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-212121?style=flat&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat)
+
+**Databases**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-101820?style=flat&logo=mongodb&logoColor=00ED64)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat)
+
+**Version Control & Development Tools**
+
+![Git](https://img.shields.io/badge/Git-101820?style=flat&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+**AI-Assisted Development**
+
+![Codex](https://img.shields.io/badge/Codex-101010?style=flat)
+![Cursor](https://img.shields.io/badge/Cursor-171717?style=flat&logo=cursor&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-101820?style=flat&logo=claude&logoColor=D97757)
+
+**Additional Technical Exposure**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+
+## Featured Projects
+
+### [Gatherly — Event Management Platform](https://github.com/rohan22456/Gatherly-Event-Management-Platform)
+
+`React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
+
+Built as a hiring assignment, Gatherly lets organizers create event pages, customize registration forms, set ticket limits, and manage participants.
+
+### [Ops Dashboard](https://github.com/rohan22456/ops-dashboard)
+
+`JavaScript` `Node.js`
+
+Helps operations teams spot declining service performance and investigate data quality issues.
+
+### [QuadB Tech Landing Page](https://github.com/rohan22456/QuadbLandingPagewebsite)
+
+`React.js` `Tailwind CSS` `JavaScript` `SVG` · [Live demo](https://quadblandingpagewebsite.netlify.app/)
+
+A mobile-first landing page with responsive layouts, custom SVG graphics, and animated transitions.
+
+### [Banking App](https://github.com/rohan22456/BankingApp)
+
+`JavaScript`
+
+A banking simulation with transfers, loan requests, account closure, and automatic logout after two minutes of inactivity.
