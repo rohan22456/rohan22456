@@ -61,7 +61,7 @@ I enjoy building responsive interfaces and the APIs behind them, from event regi
 
 `React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB`
 
-Built as a hiring assignment, Gatherly lets organizers create event pages, customize registration forms, set ticket limits, and manage participants.
+Gatherly lets organizers create event pages, customize registration forms, set ticket limits, and manage participants.
 
 ### [Ops Dashboard](https://github.com/rohan22456/ops-dashboard)
 
@@ -77,6 +77,6 @@ A mobile-first landing page with responsive layouts, custom SVG graphics, and an
 
 ### [Banking App](https://github.com/rohan22456/BankingApp)
 
-`JavaScript`
+`JavaScript` · [Live demo](https://bankingappjs.netlify.app/)
 
 A banking simulation with transfers, loan requests, account closure, and automatic logout after two minutes of inactivity.
