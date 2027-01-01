@@ -79,4 +79,4 @@ A mobile-first landing page with responsive layouts, custom SVG graphics, and an
 
 `JavaScript` · [Live demo](https://bankingappjs.netlify.app/)
 
-A banking simulation with transfers, loan requests, account closure, and automatic logout after two minutes of inactivity.
+A banking simulation with transfers, loan requests, account closure, and automatic logout. Based on the Bankist project from Jonas Schmedtmann's JavaScript course.
